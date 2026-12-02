@@ -46,8 +46,14 @@
       "source": "devblog",
       "totalArticles": 81,
       "newArticles": 0
+    },
+    {
+      "ranAt": "2026-12-02T07:01:42.421996+00:00",
+      "source": "devblog",
+      "totalArticles": 81,
+      "newArticles": 0
     }
   ],
-  "lastRun": "2026-12-01T07:39:13.821581+00:00",
+  "lastRun": "2026-12-02T07:01:42.421996+00:00",
   "totalArticles": 81
 }
