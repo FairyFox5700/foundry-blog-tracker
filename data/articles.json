@@ -1428,5 +1428,42 @@
       "hosted agents"
     ],
     "author": "Nick Brady"
+  },
+  {
+    "id": "db-hosted-agents-on-your-own-aks-public-preview",
+    "source": "devblog",
+    "title": "Hosted agents on your own AKS cluster, in public preview",
+    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+    "date": "Dec 07, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "",
+    "excerpt": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the...",
+    "tags": [
+      "microsoft foundry",
+      "aks",
+      "byo-aks",
+      "foundry agent service",
+      "hosted agents",
+      "kubernetes"
+    ],
+    "author": "Muzz Imam"
+  },
+  {
+    "id": "db-announcing-azure-ai-speech-llm-11-2026",
+    "source": "devblog",
+    "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+    "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+    "date": "Dec 07, 2026",
+    "dateISO": "2026-12-07",
+    "readTime": "",
+    "excerpt": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The post Announcing Azure Speech LLM 11-2026: 103 Languages Across 166...",
+    "tags": [
+      "microsoft foundry",
+      "azure-ai-speech",
+      "llm-speech",
+      "multilingual-speech",
+      "speech-to-text"
+    ],
+    "author": "Rena Liu"
   }
 ]
