@@ -88,8 +88,14 @@
       "source": "devblog",
       "totalArticles": 83,
       "newArticles": 2
+    },
+    {
+      "ranAt": "2026-12-09T07:00:59.626276+00:00",
+      "source": "devblog",
+      "totalArticles": 84,
+      "newArticles": 1
     }
   ],
-  "lastRun": "2026-12-08T07:01:50.200823+00:00",
-  "totalArticles": 83
+  "lastRun": "2026-12-09T07:00:59.626276+00:00",
+  "totalArticles": 84
 }

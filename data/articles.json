@@ -1465,5 +1465,25 @@
       "speech-to-text"
     ],
     "author": "Rena Liu"
+  },
+  {
+    "id": "db-coding-harnesses-hosted-agents",
+    "source": "devblog",
+    "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+    "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+    "date": "Dec 08, 2026",
+    "dateISO": "2026-12-08",
+    "readTime": "",
+    "excerpt": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets...",
+    "tags": [
+      "microsoft foundry",
+      "agent-identity",
+      "coding-agents",
+      "foundry agent service",
+      "hosted agents",
+      "opencode",
+      "pi"
+    ],
+    "author": "Muzz Imam"
   }
 ]
