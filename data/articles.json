@@ -1485,5 +1485,24 @@
       "pi"
     ],
     "author": "Muzz Imam"
+  },
+  {
+    "id": "db-trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding",
+    "source": "devblog",
+    "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
+    "url": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+    "date": "Dec 11, 2026",
+    "dateISO": "2026-12-11",
+    "readTime": "",
+    "excerpt": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces...",
+    "tags": [
+      "content understanding series",
+      "microsoft foundry",
+      "msignite",
+      "azure-ai",
+      "content-understanding",
+      "document-intelligence"
+    ],
+    "author": "Joshua"
   }
 ]
