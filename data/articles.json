@@ -1504,5 +1504,59 @@
       "document-intelligence"
     ],
     "author": "Joshua"
+  },
+  {
+    "id": "db-plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app",
+    "source": "devblog",
+    "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+    "url": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+    "date": "Dec 14, 2026",
+    "dateISO": "2026-12-14",
+    "readTime": "",
+    "excerpt": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now...",
+    "tags": [
+      "agents",
+      "foundry agent service",
+      "microsoft foundry"
+    ],
+    "author": "Leo Yao"
+  },
+  {
+    "id": "db-cicd-for-microsoft-foundry-prompt-agents",
+    "source": "devblog",
+    "title": "CI/CD for prompt agents in Microsoft Foundry",
+    "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+    "date": "Dec 15, 2026",
+    "dateISO": "2026-12-15",
+    "readTime": "",
+    "excerpt": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live. The post CI/CD for prompt agents in Microsoft Foundry appeared first on...",
+    "tags": [
+      "agents",
+      "foundry agent service",
+      "microsoft foundry",
+      "agent-versioning",
+      "cicd",
+      "github-actions",
+      "prompt-agents"
+    ],
+    "author": "Bala Venkataraman"
+  },
+  {
+    "id": "db-foundry-local-repository-update",
+    "source": "devblog",
+    "title": "Foundry Local and ONNX Runtime repository update",
+    "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+    "date": "Dec 15, 2026",
+    "dateISO": "2026-12-15",
+    "readTime": "",
+    "excerpt": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog.",
+    "tags": [
+      "microsoft foundry",
+      "foundry local",
+      "local ai",
+      "on-device",
+      "onnxruntime"
+    ],
+    "author": "Natalie Kershaw, Emma Ning"
   }
 ]
