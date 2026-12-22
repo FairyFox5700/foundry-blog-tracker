@@ -1558,5 +1558,20 @@
       "onnxruntime"
     ],
     "author": "Natalie Kershaw, Emma Ning"
+  },
+  {
+    "id": "db-disable-preview-features-on-the-foundry-project-api",
+    "source": "devblog",
+    "title": "Disable Preview Features on the Foundry Project API",
+    "url": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/",
+    "date": "Dec 18, 2026",
+    "dateISO": "2026-12-18",
+    "readTime": "",
+    "excerpt": "Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn’t...",
+    "tags": [
+      "foundry agent service",
+      "microsoft foundry"
+    ],
+    "author": "Dan Taylor"
   }
 ]
